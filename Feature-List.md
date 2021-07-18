@@ -32,16 +32,16 @@ Natr, a Flickr clone, is an application for nature photo management and sharing.
 
 ## 6. Bonus Features
 ### Albums
-Logged in users can create/edit/remove an album
-Logged in users can add/edit/remove photos to/from their albums
+* Logged in users can create/edit/remove an album
+* Logged in users can add/edit/remove photos to/from their albums
 
 ### Favorites
-Logged in users can favorite photos
+* Logged in users can favorite photos
 
 ### User Profile Page
-Logged in users can delete their accounts
-Logged in users can view their albums
-Logged in users can view their favorited photos
+* Logged in users can delete their accounts
+* Logged in users can view their albums
+* Logged in users can view their favorited photos
 
 ### Navigation Bar
-Search bar to find certain photos by tag or album or description
+* Search bar to find certain photos by tag or album or description
