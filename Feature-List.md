@@ -18,7 +18,11 @@ Natr, a Flickr clone, is an application for nature photo management and sharing.
 * Logged in users can comment on photos
 * Logged in users can edit/delete their own comments
 
-## 4. Production README
+## 4. Albums
+* Logged in users can create/edit/remove an album
+* Logged in users can add/edit/remove photos to/from their albums
+
+## 5. Production README
 * Brief explanation of what the app is and does
 * Link to live site
 * Link to wiki docs
@@ -28,13 +32,9 @@ Natr, a Flickr clone, is an application for nature photo management and sharing.
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 5. Hosting on Heroku
+## 6. Hosting on Heroku
 
-## 6. Bonus Features
-### Albums
-* Logged in users can create/edit/remove an album
-* Logged in users can add/edit/remove photos to/from their albums
-
+## 7. Bonus Features
 ### Favorites
 * Logged in users can favorite photos
 
