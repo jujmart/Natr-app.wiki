@@ -2,7 +2,7 @@
 
 Natr, a Flickr clone, is an application for nature photo management and sharing.
 
-## 1. New account creation, log in, and log out
+## 1. New Account Creation, Log In, and Log Out
 * Users can sign up, log in, and log out on respective page
 * Users can't engage in posting/commenting without logging in
 * Logged in users are redirected to the home page after logging in
