@@ -2,8 +2,8 @@
 
 Natr, a [Flickr](https://www.flickr.com) clone, is an application for nature photo management and sharing.
 
-## [Feature List](../feature-list)
+## [Feature List](../Feature-List)
 List of features needed for the minimum viable product (MVP)
 
-## [Database Schema](../database-schema)
+## [Database Schema](../Database-Schema)
 Schema of the PostgreSQL database
