@@ -1,2 +1,2 @@
 ## Users
-![Database Schema](Natr-App_Database-Schema.png?raw=true)
+![Database Schema](../Natr-App_Database-Schema.png?raw=true)
