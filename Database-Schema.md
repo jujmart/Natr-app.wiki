@@ -1,2 +1,1 @@
-## Users
-![Database Schema](/blob/main/Natr-App_Database-Schema.png?raw=true)
+![Database Schema](/jujmart/Natr-app/blob/main/Natr-App_Database-Schema.png?raw=true)
