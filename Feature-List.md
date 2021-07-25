@@ -29,8 +29,7 @@ Natr, a Flickr clone, is an application for nature photo management and sharing.
 * Link to wiki docs
 * Instructions for how to start the application on local machine
 * Discussion of technologies used
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
+* Discussion of two features that show off technical abilities
 * Code snippets to highlight the best code
 
 ## 6. Hosting on Heroku
